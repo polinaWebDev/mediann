@@ -1,4 +1,5 @@
-import { SearchPosts } from '@/features/search-posts/ui/search-posts.tsx'
+import {SearchPosts} from "@/features/search-posts";
+
 
 export default function SearchPage() {
   return (

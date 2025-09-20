@@ -1,9 +1,9 @@
 'use client'
 
 import * as React from 'react'
-import { useSearchPostsState } from '../model/use-search-posts-state'
 import { SearchPostsForm } from './search-posts-form'
 import { SearchPostsResults } from './search-posts-results'
+import { useSearchPostsState } from '../model'
 
 export const SearchPosts: React.FC = () => {
   const {

@@ -1,8 +1,7 @@
 'use client'
 
 import * as React from 'react'
-import { PostCardSkeleton, useGetPosts } from '@/entities/posts'
-import PostCard from '@/entities/posts/ui/PostCard'
+import {PostCard, PostCardSkeleton, useGetPosts} from '@/entities/posts'
 
 export const PostsList: React.FC = () => {
   const { posts, isLoading, error } = useGetPosts()

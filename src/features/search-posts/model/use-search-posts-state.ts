@@ -1,8 +1,7 @@
 'use client'
 
 import { useState, useCallback } from 'react'
-import { useSearchPosts } from '@/entities/posts/model/hooks/use-search-posts'
-import type { SearchFilters } from '@/entities/posts/model/types'
+import {SearchFilters, useSearchPosts} from "@/entities/posts/model";
 
 export const useSearchPostsState = () => {
   const [filters, setFilters] = useState<SearchFilters>({

@@ -11,7 +11,8 @@
     "format": "prettier --write .",
     "fix": "npm run format && npm run lint",
     "openapi-ts": "openapi-ts",
-    "prepare": "husky"
+    "prepare": "husky",
+    "steiger": "npx steiger ./src --watch"
   },
   "dependencies": {
     "@hey-api/client-axios": "^0.9.1",
@@ -35,6 +36,7 @@
     "@eslint/eslintrc": "^3",
     "@feature-sliced/steiger-plugin": "^0.5.7",
     "@hey-api/openapi-ts": "0.83.1",
+    "@playwright/test": "^1.55.0",
     "@tailwindcss/postcss": "^4",
     "@tanstack/eslint-plugin-query": "^5.89.0",
     "@types/node": "^20",

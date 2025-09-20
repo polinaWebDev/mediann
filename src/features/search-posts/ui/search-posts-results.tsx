@@ -3,8 +3,7 @@
 import * as React from 'react'
 import { ErrorMessage } from '@/shared/ui/molecules/error-message'
 import { EmptyState } from '@/shared/ui/molecules/empty-state'
-import PostCard from '@/entities/posts/ui/PostCard.tsx'
-import { PostCardSkeleton } from '@/entities/posts'
+import {PostCard, PostCardSkeleton} from '@/entities/posts'
 import { Post } from '@/shared/api'
 
 interface SearchPostsResultsProps {

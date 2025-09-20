@@ -10,7 +10,7 @@ import { Post } from '@/shared/api'
 import Link from 'next/link'
 import { prefetchPost } from '@/entities/posts'
 
-export default function PostCard({ id, title, body }: Post) {
+export function PostCard({ id, title, body }: Post) {
   return (
     <Link href={`/post/${id}`} onMouseEnter={() => prefetchPost(id.toString())}>
       <Card className="transition hover:scale-[1.02]">

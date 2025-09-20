@@ -53,6 +53,7 @@ export const SearchInput = React.forwardRef<HTMLInputElement, SearchInputProps>(
             placeholder={placeholder}
             className="pr-10 pl-10"
             disabled={disabled}
+            name='search'
             {...props}
           />
           {value && (
